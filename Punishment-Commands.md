@@ -1,4 +1,4 @@
-This is a sub-page of the main **Command Usage** page. [Click here to go back.](../Home)
+This is a sub-page of the main **Command Usage** page. [Click here to go back.](Home)
 
 Key things to remember from the main page:
 
@@ -37,7 +37,7 @@ Bans `target` from the network for `reason`.
 
 Examples: `/ban AlphaConqueror`, `/ban AlphaConqueror Broke the rules.`
 
-![](../img/ban.png)
+![](img/ban.png)
 
 Related: [Ban](Punishments#ban)
 
@@ -72,8 +72,8 @@ Displays the punishment history of `target` on `page`.
 
 Examples: `/history AlphaConqueror`, `/history AlphaConqueror 5`
 
-![](../img/history.png)
-![](../img/history_history.png)
+![](img/history.png)
+![](img/history_history.png)
 
 ___
 
@@ -89,7 +89,7 @@ Kicks `target` from the network for `reason`.
 
 Examples: `/kick AlphaConqueror`, `/kick AlphaConqueror Broke the rules.`
 
-![](../img/kick.png)
+![](img/kick.png)
 
 Related: [Kick](Punishments#kick)
 
@@ -107,7 +107,7 @@ Mutes `target` for `reason`.
 
 Examples: `/mute AlphaConqueror`, `/mute AlphaConqueror Broke the rules.`
 
-![](../img/mute.png)
+![](img/mute.png)
 
 Related: [Mute](Punishments#mute)
 
@@ -127,7 +127,7 @@ Temporarily bans `target` from the network for `time` `d|h|m|s` for `reason`.
 
 Examples: `/tempban AlphaConqueror 1 d`, `/tempban AlphaConqueror 30 d Broke the rules.`
 
-![](../img/tempban.png)
+![](img/tempban.png)
 
 Related: [Ban](Punishments#ban)
 
@@ -147,7 +147,7 @@ Temporarily mutes `target` for `time` `d|h|m|s` for `reason`.
 
 Examples: `/tempmute AlphaConqueror 1 d`, `/tempmute AlphaConqueror 30 d Broke the rules.`
 
-![](../img/tempmute.png)
+![](img/tempmute.png)
 
 Related: [Mute](Punishments#mute)
 
@@ -197,7 +197,7 @@ Unmutes `target` for `reason`.
 
 Examples: `/unmute AlphaConqueror`, `/unmute AlphaConqueror Appeal has been accepted.`
 
-![](../img/unmute.png)
+![](img/unmute.png)
 
 Related: [Unmute](Punishments#unmute)
 
@@ -215,7 +215,7 @@ Warns `target` for `reason`.
 
 Examples: `/warn AlphaConqueror Broke the rules.`
 
-![](../img/warn.png)
+![](img/warn.png)
 
 Related: [Warn](Punishments#warn)
 

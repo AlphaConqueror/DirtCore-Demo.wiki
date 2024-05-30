@@ -1,4 +1,4 @@
-This is a sub-page of the main **Command Usage** page. [Click here to go back.](../Home)
+This is a sub-page of the main **Command Usage** page. [Click here to go back.](Home)
 
 Key things to remember from the main page:
 
@@ -62,7 +62,7 @@ the config entry `vote.claim-free-inventory-space`.
 
 This command can not be issued via console.
 
-![](../img/vote_claim.png)
+![](img/vote_claim.png)
 
 ___
 
@@ -86,6 +86,6 @@ These stats include:
 
 Example: `/vote stats AlphaConqueror`
 
-![](../img/vote_stats.png)
+![](img/vote_stats.png)
 
 ___

@@ -38,7 +38,7 @@ Bans have the following additional fields:
 * **Unban**: The unban associated with this ban. Will be `NULL` if no unban is present.
 * **IP Ban**: If the ban is an IP ban. Will be either `true` or `false`.
 
-![](../img/tempban.png)
+![](img/tempban.png)
 
 Related:
 

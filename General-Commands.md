@@ -11,7 +11,10 @@ ___
 
 ### Index
 
+* [/dc](#discord)
 * [/dirtcore [command name]](#dirtcore-command-name)
+* [/discord](#discord)
+* [/store](#store)
 * [/vote](#vote)
 * [/vote `claim`](#vote-claim)
 * [/vote `stats` [target]](#vote-stats-target)
@@ -29,6 +32,27 @@ The main command of **DirtCore**. Enables the usage of all commands added by **D
 Typing **/dirtcore** will list all commands the command sender has permission to use.
 
 Examples: `/dirtcore`, `/dirtcore ban AlphaConqueror`
+
+___
+
+#### `/discord`
+
+**Permission**: dirtcore.discord  
+**Alias**: `/dc`
+
+Displays the link to the Discord server as defined in the config entry `discord.link`.
+
+Examples: `/discord`, `/dc`
+
+___
+
+#### `/store`
+
+**Permission**: dirtcore.store  
+
+Displays the link to the store as defined in the config entry `store-link`.
+
+Examples: `/store`
 
 ___
 

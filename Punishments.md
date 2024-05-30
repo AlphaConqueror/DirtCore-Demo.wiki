@@ -63,9 +63,10 @@ Related: [/kick \<target\> [reason...]](Punishment-Commands#kick-target-reason)
 
 ## Mute
 
-Mutes prevent users from writing chat messages or commands associated with writing chat messages.
+Mutes prevent users from writing chat messages or issue commands associated with writing chat messages,
+as defined in the config entry `mute-blocked-commands`.
 
-Mutes have the following additional fields:
+Mutes have the following additional fields: 
 
 * **Expiry**: The expiry of the mute, e.g. `2024-05-27 01:45:00`. Will be `NULL` in case of a permanent mute.
 * **History**: The history of the mute.

@@ -14,7 +14,10 @@ list all commands a user has permission to use.
 
 General commands used to operate DirtCore functions.
 
-* [/dirtcore](General-Commands#dirtcore)
+* [/dc](General-Commands#discord)
+* [/dirtcore [command name]](General-Commands#dirtcore-command-name)
+* [/discord](General-Commands#discord)
+* [/store](General-Commands#store)
 * [/vote](General-Commands#vote)
 * [/vote `claim`](General-Commands#vote-claim)
 * [/vote `stats` [target]](General-Commands#vote-stats-target)

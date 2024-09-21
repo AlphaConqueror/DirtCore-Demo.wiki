@@ -10,6 +10,17 @@ All commands listed can also be used by typing **/dirtcore [command name]**.
 Command usage is printed to the console/chat whenever invalid arguments are provided. **Simply typing /dirtcore** will
 list all commands a user has permission to use.
 
+### Managers
+
+Managers
+
+* [Chat Manager](Chat-Manager.md)
+* [Limit Manager](Limit-Manager.md)
+* [Punishment Manager](Punishment-Manager.md)
+* [Restrict Manager](Restrict-Manager.md)
+* [Verification Manager](Verification-Manager.md)
+* [Vote Manager](Vote-Manager.md)
+
 ### General commands
 
 General commands used to operate DirtCore functions.

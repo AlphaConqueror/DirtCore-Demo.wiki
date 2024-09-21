@@ -48,7 +48,7 @@ ___
 
 #### `/store`
 
-**Permission**: dirtcore.store  
+**Permission**: dirtcore.store
 
 Displays the link to the store as defined in the config entry `store-link`.
 

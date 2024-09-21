@@ -18,11 +18,12 @@ A punishment is the infliction or imposition of a penalty.
 
 All punishments are structured the following way:
 
-* **Incident ID**: An 8 character long unique ID associated with the punishment. The incident ID for DirtCraft always
+* **Incident ID**: The 8 character long unique ID associated with the punishment. The incident ID for DirtCraft always
   starts with `DC`, e.g. `DCA1B2C3`. It is oftentimes prefixed by a `#`, e.g. `#DCA1B2C3`.
-* **Timestamp**: A exact time a punishment has been issued, e.g. `2024-05-27 01:44:50`.
+* **Timestamp**: The exact time a punishment has been issued, e.g. `2024-05-27 01:44:50`.
 * **Target**: The UUID of the target, e.g. `ca236e76-904b-4e34-a62e-f90bc13e3ead`.
-* **Author**: The UUID of the author,e.g. `ca236e76-904b-4e34-a62e-f90bc13e3ead`, `00000000-0000-0000-0000-000000000000`
+* **Author**: The UUID of the author,
+  e.g. `ca236e76-904b-4e34-a62e-f90bc13e3ead`, `00000000-0000-0000-0000-000000000000`
   in case the punishment was issued via console.
 * **Reason**: The reason for the punishment.
 * **Server**: The server the punishment was issued on.
@@ -66,7 +67,7 @@ Related: [/kick \<target\> [reason...]](Punishment-Commands#kick-target-reason)
 Mutes prevent users from writing chat messages or issue commands associated with writing chat messages,
 as defined in the config entry `mute-blocked-commands`.
 
-Mutes have the following additional fields: 
+Mutes have the following additional fields:
 
 * **Expiry**: The expiry of the mute, e.g. `2024-05-27 01:45:00`. Will be `NULL` in case of a permanent mute.
 * **History**: The history of the mute.

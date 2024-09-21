@@ -25,7 +25,9 @@ ___
 
 ___
 
-#### `/ban <target> [reason...]`
+[TODO]: Add conditions to commands
+
+### `/ban <target> [reason...]`
 
 **Permission**: dirtcore.ban  
 **Arguments**:
@@ -39,11 +41,11 @@ Examples: `/ban AlphaConqueror`, `/ban AlphaConqueror Broke the rules.`
 
 ![](img/ban.png)
 
-Related: [Ban](Punishments#ban)
+Related: [Ban](Punishment-Manager#ban)
 
 ___
 
-#### `/ban-ip <target> [reason...]`
+### `/ban-ip <target> [reason...]`
 
 **Permission**: dirtcore.banip  
 **Arguments**:
@@ -56,11 +58,11 @@ evasion. If no `reason` is provided, the reason will not be updated.
 
 Examples: `/ban-ip AlphaConqueror`, `/ban-ip AlphaConqueror Ban evasion.`
 
-Related: [IP Ban](Punishments#ip-ban)
+Related: [IP Ban](Punishment-Manager#ip-ban)
 
 ___
 
-#### `/history <target> [page]`
+### `/history <target> [page]`
 
 **Permission**: dirtcore.history  
 **Arguments**:
@@ -77,7 +79,7 @@ Examples: `/history AlphaConqueror`, `/history AlphaConqueror 5`
 
 ___
 
-#### `/kick <target> [reason...]`
+### `/kick <target> [reason...]`
 
 **Permission**: dirtcore.kick  
 **Arguments**:
@@ -91,11 +93,11 @@ Examples: `/kick AlphaConqueror`, `/kick AlphaConqueror Broke the rules.`
 
 ![](img/kick.png)
 
-Related: [Kick](Punishments#kick)
+Related: [Kick](Punishment-Manager#kick)
 
 ___
 
-#### `/mute <target> [reason...]`
+### `/mute <target> [reason...]`
 
 **Permission**: dirtcore.mute  
 **Arguments**:
@@ -109,11 +111,11 @@ Examples: `/mute AlphaConqueror`, `/mute AlphaConqueror Broke the rules.`
 
 ![](img/mute.png)
 
-Related: [Mute](Punishments#mute)
+Related: [Mute](Punishment-Manager#mute)
 
 ___
 
-#### `/tempban <target> <time> <d|h|m|s> [reason...]`
+### `/tempban <target> <time> <d|h|m|s> [reason...]`
 
 **Permission**: dirtcore.tempban  
 **Arguments**:
@@ -129,11 +131,11 @@ Examples: `/tempban AlphaConqueror 1 d`, `/tempban AlphaConqueror 30 d Broke the
 
 ![](img/tempban.png)
 
-Related: [Ban](Punishments#ban)
+Related: [Ban](Punishment-Manager#ban)
 
 ___
 
-#### `/tempmute <target> <time> <d|h|m|s> [reason...]`
+### `/tempmute <target> <time> <d|h|m|s> [reason...]`
 
 **Permission**: dirtcore.tempmute  
 **Arguments**:
@@ -149,11 +151,11 @@ Examples: `/tempmute AlphaConqueror 1 d`, `/tempmute AlphaConqueror 30 d Broke t
 
 ![](img/tempmute.png)
 
-Related: [Mute](Punishments#mute)
+Related: [Mute](Punishment-Manager#mute)
 
 ___
 
-#### `/unban <target> [reason...]`
+### `/unban <target> [reason...]`
 
 **Permission**: dirtcore.unban  
 **Arguments**:
@@ -165,11 +167,11 @@ Unbans `target` from the network for `reason`.
 
 Examples: `/unban AlphaConqueror`, `/unban AlphaConqueror Appeal has been accepted.`
 
-Related: [Unban](Punishments#unban)
+Related: [Unban](Punishment-Manager#unban)
 
 ___
 
-#### `/unban-ip <target> [reason...]`
+### `/unban-ip <target> [reason...]`
 
 **Permission**: dirtcore.unbanip  
 **Arguments**:
@@ -181,11 +183,11 @@ Marks the current ban of `target` as a non-IP ban. If no `reason` is provided, t
 
 Examples: `/unban-ip AlphaConqueror`, `/unban-ip AlphaConqueror Appeal has been accepted.`
 
-Related: [IP Unban](Punishments#ip-unban)
+Related: [IP Unban](Punishment-Manager#ip-unban)
 
 ___
 
-#### `/unmute <target> [reason...]`
+### `/unmute <target> [reason...]`
 
 **Permission**: dirtcore.unmute  
 **Arguments**:
@@ -199,11 +201,11 @@ Examples: `/unmute AlphaConqueror`, `/unmute AlphaConqueror Appeal has been acce
 
 ![](img/unmute.png)
 
-Related: [Unmute](Punishments#unmute)
+Related: [Unmute](Punishment-Manager#unmute)
 
 ___
 
-#### `/warn <target> <reason...>`
+### `/warn <target> <reason...>`
 
 **Permission**: dirtcore.warn  
 **Arguments**:
@@ -217,6 +219,6 @@ Examples: `/warn AlphaConqueror Broke the rules.`
 
 ![](img/warn.png)
 
-Related: [Warn](Punishments#warn)
+Related: [Warn](Punishment-Manager#warn)
 
 ___

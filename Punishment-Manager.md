@@ -28,87 +28,83 @@ All punishments are structured the following way:
 * **Reason**: The reason for the punishment.
 * **Server**: The server the punishment was issued on.
 
-## Ban
+> ## Ban
+>
+> Bans prevent users from entering the network.
+>
+> Bans have the following additional fields:
+>
+> * **Expiry**: The expiry of the ban, e.g. `2024-05-27 01:45:00`. Will be `NULL` in case of a permanent ban.
+> * **History**: The history of the ban.
+> * **Unban**: The unban associated with this ban. Will be `NULL` if no unban is present.
+> * **IP Ban**: If the ban is an IP ban. Will be either `true` or `false`.
+>
+> Related:
+>
+> * [/ban \<target\> [reason...]](Punishment-Commands#ban-target-reason)
+> * [/tempban \<target\> \<time\> \<d|h|m|s\> [reason...]](Punishment-Commands#tempban-target-time-dhms-reason)
 
-Bans prevent users from entering the network.
+> ## IP Ban
+>
+> If a ban is marked as an IP ban, the network will be scanned for online users with IP history matches.
+> If there is a match, the user will be kicked from the server.
+>
+> Upon login, the IP history will be crosschecked for IP history entries of users with active IP bans.
+> If there is a match, the user will be prevented from entering the network.
+>
+> Related: [/ban-ip \<target\> [reason...]](Punishment-Commands#ban-ip-target-reason)
 
-Bans have the following additional fields:
+> ## Kick
+>
+> Kicks disconnect users from the network once.
+>
+> Related: [/kick \<target\> [reason...]](Punishment-Commands#kick-target-reason)
 
-* **Expiry**: The expiry of the ban, e.g. `2024-05-27 01:45:00`. Will be `NULL` in case of a permanent ban.
-* **History**: The history of the ban.
-* **Unban**: The unban associated with this ban. Will be `NULL` if no unban is present.
-* **IP Ban**: If the ban is an IP ban. Will be either `true` or `false`.
+> ## Mute
+>
+> Mutes prevent users from writing chat messages or issue commands associated with writing chat messages,
+> as defined in the config entry `mute-blocked-commands`.
+>
+> Mutes have the following additional fields:
+>
+> * **Expiry**: The expiry of the mute, e.g. `2024-05-27 01:45:00`. Will be `NULL` in case of a permanent mute.
+> * **History**: The history of the mute.
+> * **Unmute**: The unmute associated with this ban. Will be `NULL` if no unmute is present.
+>
+> Related:
+>
+> * [/mute \<target\> [reason...]](Punishment-Commands#mute-target-reason)
+> * [/tempmute \<target\> \<time\> \<d|h|m|s\> [reason...]](Punishment-Commands#tempmute-target-time-dhms-reason)
 
-Related:
+> ## Unban
+>
+> Unbans end the current ban and enable users to enter the network again.
+>
+> Unbans have the following additional fields:
+>
+> * **Reverts**: The ban this unban is associated to.
+>
+> Related: [/unban \<target\> [reason...]](Punishment-Commands#unban-target-reason)
 
-* [/ban \<target\> [reason...]](Punishment-Commands#ban-target-reason)
-* [/tempban \<target\> \<time\> \<d|h|m|s\> [reason...]](Punishment-Commands#tempban-target-time-dhms-reason)
+> ## IP Unban
+>
+> IP Unbans mark a ban as a non-IP ban.
+>
+> Related: [/unban-ip \<target\> [reason...]](Punishment-Commands#unban-ip-target-reason)
 
-## IP Ban
+> ## Unmute
+>
+> Unmutes end the current mute and enable users to take part in chat activities.
+>
+> Unmutes have the following additional fields:
+>
+> * **Reverts**: The mute this unmute is associated to.
+>
+> Related: [/unmute \<target\> [reason...]](Punishment-Commands#unmute-target-reason)
 
-If a ban is marked as an IP ban, the network will be scanned for online users with IP history matches.
-If there is a match, the user will be kicked from the server.
-
-Upon login, the IP history will be crosschecked for IP history entries of users with active IP bans.
-If there is a match, the user will be prevented from entering the network.
-
-Related: [/ban-ip \<target\> [reason...]](Punishment-Commands#ban-ip-target-reason)
-
-## Kick
-
-Kicks disconnect users from the network once.
-
-Kicks do not have additional fields.
-
-Related: [/kick \<target\> [reason...]](Punishment-Commands#kick-target-reason)
-
-## Mute
-
-Mutes prevent users from writing chat messages or issue commands associated with writing chat messages,
-as defined in the config entry `mute-blocked-commands`.
-
-Mutes have the following additional fields:
-
-* **Expiry**: The expiry of the mute, e.g. `2024-05-27 01:45:00`. Will be `NULL` in case of a permanent mute.
-* **History**: The history of the mute.
-* **Unmute**: The unmute associated with this ban. Will be `NULL` if no unmute is present.
-
-Related:
-
-* [/mute \<target\> [reason...]](Punishment-Commands#mute-target-reason)
-* [/tempmute \<target\> \<time\> \<d|h|m|s\> [reason...]](Punishment-Commands#tempmute-target-time-dhms-reason)
-
-## Unban
-
-Unbans end the current ban and enable users to enter the network again.
-
-Unbans have the following additional fields:
-
-* **Reverts**: The ban this unban is associated to.
-
-Related: [/unban \<target\> [reason...]](Punishment-Commands#unban-target-reason)
-
-## IP Unban
-
-IP Unbans mark a ban as a non-IP ban.
-
-Related: [/unban-ip \<target\> [reason...]](Punishment-Commands#unban-ip-target-reason)
-
-## Unmute
-
-Unmutes end the current mute and enable users to take part in chat activities.
-
-Unmutes have the following additional fields:
-
-* **Reverts**: The mute this unmute is associated to.
-
-Related: [/unmute \<target\> [reason...]](Punishment-Commands#unmute-target-reason)
-
-## Warn
-
-Warns notify users of their wrongdoings. If a warn is issued while the user is offline, the user will be notified the
-next time they enter the network.
-
-Warns do not have additional fields.
-
-Related: [/warn \<target\> \<reason...\>](Punishment-Commands#warn-target-reason)
+> ## Warn
+>
+> Warns notify users of their wrongdoings. If a warn is issued while the user is offline, the user will be notified the
+> next time they enter the network.
+>
+> Related: [/warn \<target\> \<reason...\>](Punishment-Commands#warn-target-reason)

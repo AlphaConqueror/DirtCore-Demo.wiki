@@ -25,7 +25,7 @@ ___
 >
 > ___
 >
-> **Permission**: n/a  
+> **Permission**: `none`  
 > **Arguments**:
 >
 > * `[command name]` - the command name
@@ -33,18 +33,18 @@ ___
 > The main command of **DirtCore**. Enables the usage of all commands added by **DirtCore**.  
 > Typing **/dirtcore** will list all commands the command sender has permission to use.
 >
-> Examples: `/dirtcore`, `/dirtcore ban AlphaConqueror`
+> Example: `/dirtcore`, `/dirtcore ban AlphaConqueror`
 
 > # `/discord`
 >
 > ___
 >
-> **Permission**: dirtcore.discord  
+> **Permission**: `dirtcore.discord`  
 > **Alias**: `/dc`
 >
 > Displays the link to the Discord server as defined in the config entry `discord.link`.
 >
-> Examples: `/discord`, `/dc`
+> Example: `/discord`, `/dc`
 
 > # `/store`
 >
@@ -54,7 +54,7 @@ ___
 >
 > Displays the link to the store as defined in the config entry `store-link`.
 >
-> Examples: `/store`
+> Example: `/store`
 
 > # `/vote`
 >
@@ -73,10 +73,12 @@ ___
 > Claims the unclaimed vote rewards. These include:
 >
 > * **default rewards**, as defined in the config entry `vote.claimed-rewards-extra-commands`
-> * **claimed votes extra rewards** for reaching a claimed vote milestone (e.g. every 10 votes users get something
+> * **claimed votes extra rewards** for reaching a claimed vote milestone (e.g. every 10 votes users
+    get something
     > extra),  
     > as defined in the config entry `vote.claimed-rewards-extra-commands`
-> * **streak extra rewards** for reaching a vote streak milestone (e.g. after voting 10 times in a row users get
+> * **streak extra rewards** for reaching a vote streak milestone (e.g. after voting 10 times in a
+    row users get
     something
     > extra),  
     > as defined in the config entry `vote.streak-extra-reward-commands`
@@ -95,7 +97,7 @@ ___
 >
 > ___
 >
-> **Permission**: dirtcore.vote.stats  
+> **Permission**: `dirtcore.vote.stats`  
 > **Arguments**:
 >
 > * `[target]` - the target user (**default**: command sender)

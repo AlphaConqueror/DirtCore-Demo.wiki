@@ -31,7 +31,7 @@ ___
 >
 > ___
 >
-> **Permission**: dirtcore.ban  
+> **Permission**: `dirtcore.ban`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -39,7 +39,7 @@ ___
 >
 > Bans `target` from the network for `reason`.
 >
-> Examples: `/ban AlphaConqueror`, `/ban AlphaConqueror Broke the rules.`
+> Example: `/ban AlphaConqueror`, `/ban AlphaConqueror Broke the rules.`
 >
 > ![](img/ban.png)
 >
@@ -49,7 +49,7 @@ ___
 >
 > ___
 >
-> **Permission**: dirtcore.banip  
+> **Permission**: `dirtcore.banip`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -59,7 +59,7 @@ ___
 > to the risk of ban
 > evasion. If no `reason` is provided, the reason will not be updated.
 >
-> Examples: `/ban-ip AlphaConqueror`, `/ban-ip AlphaConqueror Ban evasion.`
+> Example: `/ban-ip AlphaConqueror`, `/ban-ip AlphaConqueror Ban evasion.`
 >
 > Related: [IP Ban](Punishment-Manager#ip-ban)
 
@@ -68,7 +68,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.history  
+> **Permission**: `dirtcore.history`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -76,7 +76,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Displays the punishment history of `target` on `page`.
 >
-> Examples: `/history AlphaConqueror`, `/history AlphaConqueror 5`
+> Example: `/history AlphaConqueror`, `/history AlphaConqueror 5`
 >
 > ![](img/history.png)
 > ![](img/history_history.png)
@@ -85,7 +85,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.kick  
+> **Permission**: `dirtcore.kick`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -93,7 +93,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Kicks `target` from the network for `reason`.
 >
-> Examples: `/kick AlphaConqueror`, `/kick AlphaConqueror Broke the rules.`
+> Example: `/kick AlphaConqueror`, `/kick AlphaConqueror Broke the rules.`
 >
 > ![](img/kick.png)
 >
@@ -103,7 +103,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.mute  
+> **Permission**: `dirtcore.mute`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -111,7 +111,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Mutes `target` for `reason`.
 >
-> Examples: `/mute AlphaConqueror`, `/mute AlphaConqueror Broke the rules.`
+> Example: `/mute AlphaConqueror`, `/mute AlphaConqueror Broke the rules.`
 >
 > ![](img/mute.png)
 >
@@ -121,7 +121,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.tempban  
+> **Permission**: `dirtcore.tempban`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -131,7 +131,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Temporarily bans `target` from the network for `time` `d|h|m|s` for `reason`.
 >
-> Examples: `/tempban AlphaConqueror 1 d`, `/tempban AlphaConqueror 30 d Broke the rules.`
+> Example: `/tempban AlphaConqueror 1 d`, `/tempban AlphaConqueror 30 d Broke the rules.`
 >
 > ![](img/tempban.png)
 >
@@ -141,7 +141,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.tempmute  
+> **Permission**: `dirtcore.tempmute`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -151,7 +151,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Temporarily mutes `target` for `time` `d|h|m|s` for `reason`.
 >
-> Examples: `/tempmute AlphaConqueror 1 d`, `/tempmute AlphaConqueror 30 d Broke the rules.`
+> Example: `/tempmute AlphaConqueror 1 d`, `/tempmute AlphaConqueror 30 d Broke the rules.`
 >
 > ![](img/tempmute.png)
 >
@@ -161,7 +161,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.unban  
+> **Permission**: `dirtcore.unban`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -169,7 +169,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Unbans `target` from the network for `reason`.
 >
-> Examples: `/unban AlphaConqueror`, `/unban AlphaConqueror Appeal has been accepted.`
+> Example: `/unban AlphaConqueror`, `/unban AlphaConqueror Appeal has been accepted.`
 >
 > Related: [Unban](Punishment-Manager#unban)
 
@@ -177,7 +177,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.unbanip  
+> **Permission**: `dirtcore.unbanip`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -186,7 +186,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 > Marks the current ban of `target` as a non-IP ban. If no `reason` is provided, the reason will not
 > be updated.
 >
-> Examples: `/unban-ip AlphaConqueror`, `/unban-ip AlphaConqueror Appeal has been accepted.`
+> Example: `/unban-ip AlphaConqueror`, `/unban-ip AlphaConqueror Appeal has been accepted.`
 >
 > Related: [IP Unban](Punishment-Manager#ip-unban)
 
@@ -194,7 +194,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.unmute  
+> **Permission**: `dirtcore.unmute`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -202,7 +202,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Unmutes `target` for `reason`.
 >
-> Examples: `/unmute AlphaConqueror`, `/unmute AlphaConqueror Appeal has been accepted.`
+> Example: `/unmute AlphaConqueror`, `/unmute AlphaConqueror Appeal has been accepted.`
 >
 > ![](img/unmute.png)
 >
@@ -212,7 +212,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > ___
 >
-> **Permission**: dirtcore.warn  
+> **Permission**: `dirtcore.warn`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -220,7 +220,7 @@ TODO: Update picture. Unmute/Unban have been moved to the hover display.
 >
 > Warns `target` for `reason`.
 >
-> Examples: `/warn AlphaConqueror Broke the rules.`
+> Example: `/warn AlphaConqueror Broke the rules.`
 >
 > ![](img/warn.png)
 >

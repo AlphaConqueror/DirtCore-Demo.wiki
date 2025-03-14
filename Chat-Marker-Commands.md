@@ -31,26 +31,26 @@ ___
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.admin.grant  
+> **Permission**: `dirtcore.chatmarker.admin.grant`  
 > **Arguments**:
 >
 > * `<target>` - the target user
 > * `<marker>` - the chat marker
 >
-> Grants `target` `marker`.
+> Grants `target` the `marker`.
 >
 > The following conditions must be met:
 >
 > * `marker` exists
 > * `target` did not unlock `marker`
 >
-> Examples: `/chat-marker admin grant AlphaConqueror default`
+> Example: `/chat-marker admin grant AlphaConqueror default`
 
 > # `/chat-marker admin revoke <target> <marker>`
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.admin.revoke  
+> **Permission**: `dirtcore.chatmarker.admin.revoke`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -63,13 +63,13 @@ ___
 > * `marker` exists
 > * `target` did unlock `marker`
 >
-> Examples: `/chat-marker admin revoke AlphaConqueror default`
+> Example: `/chat-marker admin revoke AlphaConqueror default`
 
 > # `/chat-marker admin set <target> <marker>`
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.admin.set  
+> **Permission**: `dirtcore.chatmarker.admin.set`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -83,13 +83,13 @@ ___
 > * `marker` exists
 > * `marker` is [available](Chat-Manager.md#available-chat-marker) for `target`
 >
-> Examples: `/chat-marker admin set AlphaConqueror default`
+> Example: `/chat-marker admin set AlphaConqueror default`
 
 > # `/chat-marker admin unset <target>`
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.admin.unset  
+> **Permission**: `dirtcore.chatmarker.admin.unset`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -101,7 +101,7 @@ ___
 >
 > * `target` has an [active chat marker](Chat-Manager.md#active-chat-marker)
 >
-> Examples: `/chat-marker admin unset AlphaConqueror`
+> Example: `/chat-marker admin unset AlphaConqueror`
 
 ___
 
@@ -109,14 +109,14 @@ ___
 
 ![](img/chat_marker_list.png)
 
-The button `[✔]` can be used to set the related chat marker as
+The `[✔]` button can be used to set the related chat marker as
 the [active chat marker](Chat-Manager.md#active-chat-marker).
 
 > # `/chat-marker list [page]`
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.list.own  
+> **Permission**: `dirtcore.chatmarker.list.own`  
 > **Arguments**:
 >
 > * `[page]` - the reason (**min**: 1)
@@ -127,13 +127,13 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > * `target` has an [active chat marker](Chat-Manager.md#active-chat-marker)
 >
-> Examples: `/chat-marker list`, `/chat-marker list 1`
+> Example: `/chat-marker list`, `/chat-marker list 1`
 
 > # `/chat-marker list <target> [page]`
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.list.others  
+> **Permission**: `dirtcore.chatmarker.list.others`  
 > **Arguments**:
 >
 > * `<target>` - the target user
@@ -145,7 +145,7 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > * `target` has an [active chat marker](Chat-Manager.md#active-chat-marker)
 >
-> Examples: `/chat-marker list AlphaConqueror`, `/chat-marker list AlphaConqueror 1`
+> Example: `/chat-marker list AlphaConqueror`, `/chat-marker list AlphaConqueror 1`
 
 ---
 
@@ -153,7 +153,7 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > ___
 >
-> **Permission**: dirtcore.chatmarker.set    
+> **Permission**: `dirtcore.chatmarker.set`    
 > **Arguments**:
 >
 > * `<marker>` - the chat marker
@@ -166,7 +166,7 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 > * `marker` exists
 > * `marker` is [available](Chat-Manager.md#available-chat-marker) for the command sender
 >
-> Examples: `/chat-marker set AlphaConqueror default`
+> Example: `/chat-marker set AlphaConqueror default`
 
 > # `/chat-marker unset`
 >
@@ -181,7 +181,7 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > * the command sender has an [active chat marker](Chat-Manager.md#active-chat-marker)
 >
-> Examples: `/chat-marker unset`
+> Example: `/chat-marker unset`
 
 > # `/chat-markers`
 >
@@ -189,4 +189,4 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > **Redirects to**: [/chat-marker list [page|target]](#chat-marker-list-pagetarget)
 >
-> Examples: `/chat-markers`
+> Example: `/chat-markers`

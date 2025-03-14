@@ -45,15 +45,15 @@ ___
 > > **Arguments**:
 > >
 > > * `<block>` - the block
-> > * `<rule>` - the [rule](Limit-Manager.md#rules)
+> > * `<rule>` - the [rule](Limit-Manager#rules)
 > > * `<amount>` - the amount of blocks (**min**: 1)
 > >
 > > Limits the amount of `block` to `amount` that can be placed in the context of `rule`.
 > >
 > > The following conditions must be met:
 > >
-> > * `block` must not be [empty](General-Definitions.md#empty-block)
-> > * `block` must not be [limited](Limit-Manager.md#limited-block)
+> > * `block` must not be [empty](General-Definitions#empty-block)
+> > * `block` must not be [limited](Limit-Manager#limited-block)
 > >
 > > Example: `/limit admin add minecraft:dirt GLOBAL 1`
 >
@@ -64,7 +64,7 @@ ___
 > > **Permission**: `dirtcore.limit.admin.add`  
 > > **Arguments**:
 > >
-> > * `<rule>` - the [rule](Limit-Manager.md#rules)
+> > * `<rule>` - the [rule](Limit-Manager#rules)
 > > * `<amount>` - the amount of blocks (**min**: 1)
 > >
 > > Limits the amount of the block in hand to `amount` that can be placed in the context of `rule`.
@@ -72,8 +72,8 @@ ___
 > > The following conditions must be met:
 > >
 > > * the command sender must have a block in hand
-> > * the block in hand must not be [empty](General-Definitions.md#empty-block)
-> > * the block in hand must not be [limited](Limit-Manager.md#limited-block)
+> > * the block in hand must not be [empty](General-Definitions#empty-block)
+> > * the block in hand must not be [limited](Limit-Manager#limited-block)
 > >
 > > Example: `/limit admin add GLOBAL 1`
 
@@ -104,13 +104,13 @@ ___
 > >
 > > * `<block>` - the block
 > >
-> > Removes the [reason](Limit-Manager.md#reason) of
-> > the [limited block](Limit-Manager.md#limited-block) for `block`.
+> > Removes the [reason](Limit-Manager#reason) of
+> > the [limited block](Limit-Manager#limited-block) for `block`.
 > >
 > > The following conditions must be met:
 > >
-> > * `block` must not be [empty](General-Definitions.md#empty-block)
-> > * `block` must be [limited](Limit-Manager.md#limited-block)
+> > * `block` must not be [empty](General-Definitions#empty-block)
+> > * `block` must be [limited](Limit-Manager#limited-block)
 > >
 > > Example: `/limit admin edit minecraft:dirt reason remove`
 >
@@ -124,13 +124,13 @@ ___
 > > * `<block>` - the block
 > > * `<reason>` - the reason
 > >
-> > Sets `reason` as the [reason](Limit-Manager.md#reason) of
-> > the [limited block](Limit-Manager.md#limited-block) for `block`.
+> > Sets `reason` as the [reason](Limit-Manager#reason) of
+> > the [limited block](Limit-Manager#limited-block) for `block`.
 > >
 > > The following conditions must be met:
 > >
-> > * `block` must not be [empty](General-Definitions.md#empty-block)
-> > * `block` must be [limited](Limit-Manager.md#limited-block)
+> > * `block` must not be [empty](General-Definitions#empty-block)
+> > * `block` must be [limited](Limit-Manager#limited-block)
 > > * `reason` must not be blank
 > >
 > > Example: `/limit admin edit minecraft:dirt reason remove`
@@ -143,16 +143,16 @@ ___
 > > **Arguments**:
 > >
 > > * `<block>` - the block
-> > * `<rule>` - the [rule](Limit-Manager.md#rules)
+> > * `<rule>` - the [rule](Limit-Manager#rules)
 > >
-> > Removes `rule` as a [rule](Limit-Manager.md#rules) from
-> > the [limited block](Limit-Manager.md#limited-block) for `block`.
+> > Removes `rule` as a [rule](Limit-Manager#rules) from
+> > the [limited block](Limit-Manager#limited-block) for `block`.
 > >
 > > The following conditions must be met:
 > >
-> > * `block` must not be [empty](General-Definitions.md#empty-block)
-> > * `block` must be [limited](Limit-Manager.md#limited-block)
-> > * `rule` must be included in the [limited block](Limit-Manager.md#limited-block)
+> > * `block` must not be [empty](General-Definitions#empty-block)
+> > * `block` must be [limited](Limit-Manager#limited-block)
+> > * `rule` must be included in the [limited block](Limit-Manager#limited-block)
 > >
 > > Example: `/limit admin edit minecraft:dirt rule remove GLOBAL`
 >
@@ -164,16 +164,16 @@ ___
 > > **Arguments**:
 > >
 > > * `<block>` - the block
-> > * `<rule>` - the [rule](Limit-Manager.md#rules)
+> > * `<rule>` - the [rule](Limit-Manager#rules)
 > > * `<amount>` - the amount of blocks (**min**: 1)
 > >
-> > Sets `rule` as a [rule](Limit-Manager.md#rules) with `amount` to
-> > the [limited block](Limit-Manager.md#limited-block) for `block`.
+> > Sets `rule` as a [rule](Limit-Manager#rules) with `amount` to
+> > the [limited block](Limit-Manager#limited-block) for `block`.
 > >
 > > The following conditions must be met:
 > >
-> > * `block` must not be [empty](General-Definitions.md#empty-block)
-> > * `block` must be [limited](Limit-Manager.md#limited-block)
+> > * `block` must not be [empty](General-Definitions#empty-block)
+> > * `block` must be [limited](Limit-Manager#limited-block)
 > >
 > > Example: `/limit admin edit minecraft:dirt rule set GLOBAL 1`
 
@@ -184,7 +184,7 @@ ___
 > **Permission**: `dirtcore.limit.admin.entry`  
 > **Arguments**:
 >
-> * `<blockPos>` - the [block position](General-Definitions.md#block-position) of the limited block
+> * `<blockPos>` - the [block position](General-Definitions#block-position) of the limited block
     entry
 > * `[world]` - the world (**default**: command sender world)
 >
@@ -201,12 +201,12 @@ ___
 >
 > * `[block]` - the block (**default**: command sender block in hand)
 >
-> Removes the [limited block](Limit-Manager.md#limited-block) for `block`.
+> Removes the [limited block](Limit-Manager#limited-block) for `block`.
 >
 > The following conditions must be met:
 >
-> * `block` must not be [empty](General-Definitions.md#empty-block)
-> * `block` must be [limited](Limit-Manager.md#limited-block)
+> * `block` must not be [empty](General-Definitions#empty-block)
+> * `block` must be [limited](Limit-Manager#limited-block)
 >
 > Example: `/limit admin remove`, `/limit admin remove minecraft:dirt`
 
@@ -221,13 +221,13 @@ ___
 >
 > * `[block]` - the block (**default**: command sender block in hand)
 >
-> Displays the graphical listing of details of the [limited block](Limit-Manager.md#limited-block)
+> Displays the graphical listing of details of the [limited block](Limit-Manager#limited-block)
 > for `block`.
 >
 > The following conditions must be met:
 >
-> * `block` must not be [empty](General-Definitions.md#empty-block)
-> * `block` must be [limited](Limit-Manager.md#limited-block)
+> * `block` must not be [empty](General-Definitions#empty-block)
+> * `block` must be [limited](Limit-Manager#limited-block)
 >
 > Example: `/limit details`, `/limit details minecraft:dirt`
 >
@@ -250,13 +250,13 @@ ___
 > * `--target` - the user target (**default**: command sender,
     **permission**: `dirtcore.limit.entries.others`)
 >
-> Displays the graphical listing of details of the [limited block](Limit-Manager.md#limited-block)
+> Displays the graphical listing of details of the [limited block](Limit-Manager#limited-block)
 > for `block`.
 >
 > The following conditions must be met:
 >
-> * `block` must not be [empty](General-Definitions.md#empty-block)
-> * `block` must be [limited](Limit-Manager.md#limited-block)
+> * `block` must not be [empty](General-Definitions#empty-block)
+> * `block` must be [limited](Limit-Manager#limited-block)
 >
 > Example: `/limit entries`, `/limit entries minecraft:dirt`,
 > `/limit entries --target AlphaConqueror`
@@ -288,12 +288,12 @@ entries of the related limited block in the context of the related rule.
 >
 > * `[page]` - the page (**min**: 1)
 >
-> Lists all [limited blocks](Limit-Manager.md#limited-block).
+> Lists all [limited blocks](Limit-Manager#limited-block).
 >
 > The following conditions must be met:
 >
-> * `block` must not be [empty](General-Definitions.md#empty-block)
-> * `block` must be [limited](Limit-Manager.md#limited-block)
+> * `block` must not be [empty](General-Definitions#empty-block)
+> * `block` must be [limited](Limit-Manager#limited-block)
 >
 > Example: `/limit list`, `/limit list 1`
 
@@ -307,7 +307,7 @@ entries of the related limited block in the context of the related rule.
 > * `<target>` - the target user
 > * `[page]` - the page (**min**: 1)
 >
-> Lists all [limited blocks](Limit-Manager.md#limited-block) using `target` as the context.
+> Lists all [limited blocks](Limit-Manager#limited-block) using `target` as the context.
 >
 > Example: `/limit list AlphaConqueror`, `/limit list AlphaConqueror 1`
 

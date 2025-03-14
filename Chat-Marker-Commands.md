@@ -75,13 +75,13 @@ ___
 > * `<target>` - the target user
 > * `<marker>` - the chat marker
 >
-> Sets `marker` as the [active chat marker](Chat-Manager.md#active-chat-marker) in
-> the [player data](User-Manager.md#player-data) of `target`.
+> Sets `marker` as the [active chat marker](Chat-Manager#active-chat-marker) in
+> the [player data](User-Manager#player-data) of `target`.
 >
 > The following conditions must be met:
 >
 > * `marker` exists
-> * `marker` is [available](Chat-Manager.md#available-chat-marker) for `target`
+> * `marker` is [available](Chat-Manager#available-chat-marker) for `target`
 >
 > Example: `/chat-marker admin set AlphaConqueror default`
 
@@ -94,12 +94,12 @@ ___
 >
 > * `<target>` - the target user
 >
-> Unsets the [active chat marker](Chat-Manager.md#active-chat-marker) in
-> the [player data](User-Manager.md#player-data) of `target`.
+> Unsets the [active chat marker](Chat-Manager#active-chat-marker) in
+> the [player data](User-Manager#player-data) of `target`.
 >
 > The following conditions must be met:
 >
-> * `target` has an [active chat marker](Chat-Manager.md#active-chat-marker)
+> * `target` has an [active chat marker](Chat-Manager#active-chat-marker)
 >
 > Example: `/chat-marker admin unset AlphaConqueror`
 
@@ -110,7 +110,7 @@ ___
 ![](img/chat_marker_list.png)
 
 The `[✔]` button can be used to set the related chat marker as
-the [active chat marker](Chat-Manager.md#active-chat-marker).
+the [active chat marker](Chat-Manager#active-chat-marker).
 
 > # `/chat-marker list [page]`
 >
@@ -121,11 +121,11 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > * `[page]` - the reason (**min**: 1)
 >
-> Lists [available chat markers](Chat-Manager.md#available-chat-marker) for the command sender.
+> Lists [available chat markers](Chat-Manager#available-chat-marker) for the command sender.
 >
 > The following conditions must be met:
 >
-> * `target` has an [active chat marker](Chat-Manager.md#active-chat-marker)
+> * `target` has an [active chat marker](Chat-Manager#active-chat-marker)
 >
 > Example: `/chat-marker list`, `/chat-marker list 1`
 
@@ -139,11 +139,11 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 > * `<target>` - the target user
 > * `[page]` - the reason (**min**: 1)
 >
-> Lists [available chat markers](Chat-Manager.md#available-chat-marker) for `target`.
+> Lists [available chat markers](Chat-Manager#available-chat-marker) for `target`.
 >
 > The following conditions must be met:
 >
-> * `target` has an [active chat marker](Chat-Manager.md#active-chat-marker)
+> * `target` has an [active chat marker](Chat-Manager#active-chat-marker)
 >
 > Example: `/chat-marker list AlphaConqueror`, `/chat-marker list AlphaConqueror 1`
 
@@ -158,13 +158,13 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > * `<marker>` - the chat marker
 >
-> Sets `marker` as the [active chat marker](Chat-Manager.md#active-chat-marker) in
-> the [player data](User-Manager.md#player-data) of the command sender.
+> Sets `marker` as the [active chat marker](Chat-Manager#active-chat-marker) in
+> the [player data](User-Manager#player-data) of the command sender.
 >
 > The following conditions must be met:
 >
 > * `marker` exists
-> * `marker` is [available](Chat-Manager.md#available-chat-marker) for the command sender
+> * `marker` is [available](Chat-Manager#available-chat-marker) for the command sender
 >
 > Example: `/chat-marker set AlphaConqueror default`
 
@@ -174,12 +174,12 @@ the [active chat marker](Chat-Manager.md#active-chat-marker).
 >
 > **Permission**: dirtcore.chatmarker.unset
 >
-> Unsets the [active chat marker](Chat-Manager.md#active-chat-marker) in
-> the [player data](User-Manager.md#player-data) of the command sender.
+> Unsets the [active chat marker](Chat-Manager#active-chat-marker) in
+> the [player data](User-Manager#player-data) of the command sender.
 >
 > The following conditions must be met:
 >
-> * the command sender has an [active chat marker](Chat-Manager.md#active-chat-marker)
+> * the command sender has an [active chat marker](Chat-Manager#active-chat-marker)
 >
 > Example: `/chat-marker unset`
 

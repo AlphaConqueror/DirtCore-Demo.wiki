@@ -75,13 +75,13 @@ ___
 > * `<target>` - the target user
 > * `<prefix>` - the prefix
 >
-> Sets `prefix` as the [active prefix](Chat-Manager.md#active-prefix) in
-> the [player data](User-Manager.md#player-data) of `target`.
+> Sets `prefix` as the [active prefix](Chat-Manager#active-prefix) in
+> the [player data](User-Manager#player-data) of `target`.
 >
 > The following conditions must be met:
 >
 > * `prefix` exists
-> * `prefix` is [available](Chat-Manager.md#available-prefix) for `target`
+> * `prefix` is [available](Chat-Manager#available-prefix) for `target`
 >
 > Example: `/prefix admin set AlphaConqueror default`
 
@@ -94,12 +94,12 @@ ___
 >
 > * `<target>` - the target user
 >
-> Unsets the [active prefix](Chat-Manager.md#active-prefix) in
-> the [player data](User-Manager.md#player-data) of `target`.
+> Unsets the [active prefix](Chat-Manager#active-prefix) in
+> the [player data](User-Manager#player-data) of `target`.
 >
 > The following conditions must be met:
 >
-> * `target` has an [active prefix](Chat-Manager.md#active-prefix)
+> * `target` has an [active prefix](Chat-Manager#active-prefix)
 >
 > Example: `/prefix admin unset AlphaConqueror`
 
@@ -110,7 +110,7 @@ ___
 ![](img/prefix_list.png)
 
 The `[✔]` button can be used to set the related prefix as
-the [active prefix](Chat-Manager.md#active-prefix).
+the [active prefix](Chat-Manager#active-prefix).
 
 > # `/prefix list [page]`
 >
@@ -121,11 +121,11 @@ the [active prefix](Chat-Manager.md#active-prefix).
 >
 > * `[page]` - the reason (**min**: 1)
 >
-> Lists [available prefixes](Chat-Manager.md#available-prefix) for the command sender.
+> Lists [available prefixes](Chat-Manager#available-prefix) for the command sender.
 >
 > The following conditions must be met:
 >
-> * `target` has an [active prefix](Chat-Manager.md#active-prefix)
+> * `target` has an [active prefix](Chat-Manager#active-prefix)
 >
 > Example: `/prefix list`, `/prefix list 1`
 
@@ -139,11 +139,11 @@ the [active prefix](Chat-Manager.md#active-prefix).
 > * `<target>` - the target user
 > * `[page]` - the reason (**min**: 1)
 >
-> Lists [available prefixes](Chat-Manager.md#available-prefix) for `target`.
+> Lists [available prefixes](Chat-Manager#available-prefix) for `target`.
 >
 > The following conditions must be met:
 >
-> * `target` has an [active prefix](Chat-Manager.md#active-prefix)
+> * `target` has an [active prefix](Chat-Manager#active-prefix)
 >
 > Example: `/prefix list AlphaConqueror`, `/prefix list AlphaConqueror 1`
 
@@ -158,13 +158,13 @@ the [active prefix](Chat-Manager.md#active-prefix).
 >
 > * `<prefix>` - the prefix
 >
-> Sets `prefix` as the [active prefix](Chat-Manager.md#active-prefix) in
-> the [player data](User-Manager.md#player-data) of the command sender.
+> Sets `prefix` as the [active prefix](Chat-Manager#active-prefix) in
+> the [player data](User-Manager#player-data) of the command sender.
 >
 > The following conditions must be met:
 >
 > * `prefix` exists
-> * `prefix` is [available](Chat-Manager.md#available-prefix) for the command sender
+> * `prefix` is [available](Chat-Manager#available-prefix) for the command sender
 >
 > Example: `/prefix set AlphaConqueror default`
 
@@ -174,12 +174,12 @@ the [active prefix](Chat-Manager.md#active-prefix).
 >
 > **Permission**: dirtcore.prefix.unset
 >
-> Unsets the [active prefix](Chat-Manager.md#active-prefix) in
-> the [player data](User-Manager.md#player-data) of the command sender.
+> Unsets the [active prefix](Chat-Manager#active-prefix) in
+> the [player data](User-Manager#player-data) of the command sender.
 >
 > The following conditions must be met:
 >
-> * the command sender has an [active prefix](Chat-Manager.md#active-prefix)
+> * the command sender has an [active prefix](Chat-Manager#active-prefix)
 >
 > Example: `/prefix unset`
 
